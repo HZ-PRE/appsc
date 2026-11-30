@@ -1,6 +1,6 @@
 var NODEAPI = 'http://10.10.25.202:8082/'
 
-const APPACCESSKETLIST= ['lxf','mxh','suzijie','yangzhongjie','liuyisen','gongpenglong','huangshuiping','yangjiaming','ly','jiajunhao','yangjing','yangzhicheng','sbw','hw'];
+const APPACCESSKETLIST= ['lxf','mxh','tlc','suzijie','yangzhongjie','liuyisen','gongpenglong','huangshuiping','yangjiaming','ly','jiajunhao','yangjing','yangzhicheng','sbw','hw'];
 const ADMINAPPACCESSKETLIST =['lxf','liuyisen']
 const COUNTRIESCN = [
     "香港","澳门","台湾","中国","美国","日本","韩国","朝鲜","俄罗斯",
@@ -160,17 +160,22 @@ const APPTYPENAME = [
         name: "启航",
         val: "qihang",
         host: "host_qihang.txt",
-        origin:"qihang.otcopusapp.work:18302"
+        origin:"qihang.otcopusapp.work:18302=api.otcopusapp.work"
     }, {
         name: "快飞",
         val: "bsm",
         host: "host_kuaifei.txt",
-        origin:"huiguoapi.otcopusapp.work:18408" //api.huiguovpn.win
+        origin:"huiguoapi.otcopusapp.work:18408=api.otcopusapp.work" //api.huiguovpn.win
+    }, {
+        name: "hikma",
+        val: "hikma",
+        host: "host_hikma.txt",
+        origin:"hikma.otcopusapp.work:18409=api.otcopusapp.work" //api.huiguovpn.win
     }, {
         name: "天上",
         val: "tianshang",
         host: "host_tianshang.txt",
-        origin:"tianshang.otcopusapp.work:18403"
+        origin:"tianshang.otcopusapp.work:18403=api.otcopusapp.work"
     }, {
         name: "蓝鹰",
         val: "ly",

@@ -471,7 +471,8 @@ window.server_host = {
 		},
 
 		statusText(status) {
-			return Number(status) === 0 ? '开启' : '关闭';
+			let s = Number(status);
+			return s === 0 ? '开启' : s === 1 ? '关闭' : '注销';
 		},
 		isUseText(isUse) {
 			return Number(isUse) === 0 ? '未使用' : '已使用';
