@@ -362,6 +362,7 @@ window.server_node = {
 						|| (node.in_ip || '').toLowerCase().indexOf(keyword) !== -1
 						|| (node.city || '').toLowerCase().indexOf(keyword) !== -1
 						|| (node.zz_app || '').toLowerCase().indexOf(keyword) !== -1
+						|| (node.in_domain || '').toLowerCase().indexOf(keyword) !== -1
 						|| (node.note || '').toLowerCase().indexOf(keyword) !== -1;
 				});
 			}

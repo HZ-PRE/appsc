@@ -1,5 +1,5 @@
 // 本次更新的版本
-const appVersion = 286;
+const appVersion = 287;
 
 // 本次更新说明
 const appVersionTxt = "节点可域名绑定";
