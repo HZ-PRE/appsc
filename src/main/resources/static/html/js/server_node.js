@@ -12,6 +12,7 @@ window.server_node = {
 			in_ip_port:'',
 			in_ip_user:'',
 			in_ip_pwd:'',
+			in_domain:'',
 			dw:0,
 			note:'',
 		},
@@ -462,6 +463,7 @@ window.server_node = {
 				'<span class="label">入口ssh端口</span><span class="value">' + (this.esc(node.in_ip_port) || '-') + '</span>' +
 				'<span class="label">入口ssh账号</span><span class="value">' + (this.esc(node.in_ip_user) || '-') + '</span>' +
 				'<span class="label">入口ssh密码</span><span class="value">' + (this.esc(node.in_ip_pwd) || '-') + '</span>' +
+				'<span class="label">入口域名</span><span class="value">' + (this.esc(node.in_domain) || '-') + '</span>' +
 				'<span class="label">带宽</span><span class="value">' + (this.esc(node.dw) || '-') + '</span>'+
 				'<span class="label">默认网卡</span><span class="value">' + (this.esc(node.device) || '-') + '</span>'+
 				'<span class="label">中转应用</span><span class="value">' + (this.esc(node.zz_app) || '-') + '</span>'+

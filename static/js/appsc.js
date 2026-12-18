@@ -78,6 +78,12 @@ const APPKFTYPE=[
         origin:"kf.yingmaox.cc"
     },
     {
+        name: "AI客服",
+        val: 'gz_ai_kf',
+        host: "gz_ai_kefu.txt",
+        origin:"kf.yingmaox.cc"
+    },
+    {
         name: "海外客服",
         val: 'hw_kf',
         host: "hw_kefu.txt",
@@ -190,7 +196,7 @@ const APPTYPENAME = [
         name: "即刻连",
         val: "jkl",
         host: "host_jkl.txt",
-        origin:""
+        origin:"qq-wx-tb-bd-mail-records.sogasinie.com"
     },{
         name: "回程",
         val: "huicheng",
